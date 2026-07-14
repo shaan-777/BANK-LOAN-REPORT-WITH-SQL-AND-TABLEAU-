@@ -73,8 +73,8 @@ The Summary Dashboard provides a high-level overview of the overall loan portfol
 - Monitor loan funding efficiency.
 - Track borrower repayment patterns.
 
+<img width="1217" height="624" alt="Screenshot 2026-07-14 at 22 52 21" src="https://github.com/user-attachments/assets/03e1c626-1a42-4a10-8bf6-eca9b4f563fb" />
 
-![Uploading Screenshot 2026-07-14 at 22.52.21.png…]()
 
 
 ---
