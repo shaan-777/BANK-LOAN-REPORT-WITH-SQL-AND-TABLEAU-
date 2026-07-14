@@ -204,4 +204,4 @@ BANK-LOAN-ANALYSIS-DASHBOARD
 ### Krith Thakker
 
 - GitHub : https://github.com/shaan-777
-- LinkedIn : YOUR_LINK_HERE
+- LinkedIn :https://www.linkedin.com/in/krith-thakker-284709286/
